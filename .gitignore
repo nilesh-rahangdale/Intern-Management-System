@@ -1,0 +1,161 @@
+# =========================
+# Backend (Java / Spring Boot / Maven)
+# =========================
+
+Backend/target/
+Backend/dist/
+Backend/*.jar
+Backend/*.wa
+
+Backend/.classpath
+Backend/.project
+Backend/.settings/
+Backend/.idea/
+Backend/*.iml
+Backend/.vscode/
+
+Backend/*.log
+Backend/logs/
+Backend/*.pid
+
+Backend/.env
+Backend/application.properties
+Backend/application-fabric.yaml
+
+
+
+# =========================
+# Frontend (React / Node / Vite)
+# =========================
+
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+
+Frontend/npm-debug.log*
+Frontend/yarn-debug.log*
+Frontend/yarn-error.log*
+
+Frontend/.env
+Frontend/.env.*
+
+Frontend/.vscode/
+Frontend/.idea/
+Frontend/*.iml
+
+Frontend/.DS_Store
+
+
+
+# =========================
+# Blockchain (Hyperledger Fabric)
+# =========================
+
+Blockchain/logs/
+Blockchain/*.log
+
+Blockchain/organizations/
+Blockchain/crypto-config/
+
+
+
+
+# =========================
+# IDE / Editors
+# =========================
+
+.vscode/
+.idea/
+
+.sublime-project
+.sublime-workspace
+
+*.code-workspace
+
+*.swp
+*.swo
+*~
+
+.editorconfig
+
+
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+.DS_Store?
+._*
+
+.Spotlight-V100
+.Trashes
+
+ehthumbs.db
+
+AppleDouble
+.LSOverride
+
+
+
+
+# =========================
+# Temporary Files
+# =========================
+
+temp/
+tmp/
+
+*.tmp
+*.temp
+
+
+
+
+# =========================
+# Build Files
+# =========================
+
+*/dist/
+*/build/
+*/target/
+
+out/
+
+
+
+
+# =========================
+# Test Coverage
+# =========================
+
+coverage/
+.nyc_output/
+
+
+
+
+# =========================
+# Secrets / Certificates
+# =========================
+
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+
+.env
+
+
+
+
+# =========================
+# Database Files
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3

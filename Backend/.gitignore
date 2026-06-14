@@ -1,0 +1,69 @@
+# Maven
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+
+# Spring Tool Suite (STS)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+
+# Gradle
+build/
+
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+
+# VS Code
+.vscode/
+
+
+# Logs
+*.log
+
+
+# Environment & Secrets
+.env
+application.properties
+application-fabric.yaml
+
+
+# Certificates / Keys
+*.p12
+*.pem
+*.crt
+*.key
+
+
+# Generated Storage
+ServerStorage/
+
+
+# OS Files
+.DS_Store
+Thumbs.db
